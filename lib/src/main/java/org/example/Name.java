@@ -1,5 +1,7 @@
 package nl.bvkatwijk.codegen;
 
+import java.util.regex.Pattern;
+
 public class Name {
     static String capitalize(String string) {
         return Pattern.compile("^.")
