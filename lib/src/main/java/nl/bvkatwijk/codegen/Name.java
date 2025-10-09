@@ -9,9 +9,16 @@ public class Name {
             .replaceFirst(m -> m.group().toUpperCase());
     }
 
-    static String uncapitalize(String string) {
+    public static String uncapitalize(String string) {
         return Pattern.compile("^.")
             .matcher(string)
             .replaceFirst(m -> m.group().toLowerCase());
+    }
+
+    public static String convertCamelCaseToSnakeRegex(String input) {
+        return input
+            .replaceAll("([A-Z])(?=[A-Z])", "$1_")
+            .replaceAll("([a-z])([A-Z])", "$1_$2")
+            .toLowerCase();
     }
 }
