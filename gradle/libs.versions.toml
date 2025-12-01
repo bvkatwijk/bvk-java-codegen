@@ -2,7 +2,7 @@
 junit-jupiter = "5.13.4"
 lombok = "1.18.42"
 vavr = "0.10.7"
-approvaltests = "25.5.0"
+approvaltests = "25.9.0"
 
 [libraries]
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit-jupiter" }
