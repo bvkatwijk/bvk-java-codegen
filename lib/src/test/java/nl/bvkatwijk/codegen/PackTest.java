@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class PackTest {
     @Test
     void ab() {
-        assertEquals("a.b", new Pack(List.of("a", "b")));
+        assertEquals("a.b", new Pack(List.of("a", "b")).format());
     }
 
 }
